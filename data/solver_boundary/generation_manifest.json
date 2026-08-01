@@ -1,0 +1,130 @@
+{
+  "generator": "generate_boundary_instances.py",
+  "design": "nested 10/16/22 prefixes with shared physical setting",
+  "shared_setting": {
+    "motherships": 2,
+    "X": 4.0,
+    "Y": 4.0,
+    "r": 0.11
+  },
+  "scale_zones": {
+    "SMI": 10,
+    "MI": 16,
+    "LMI": 22
+  },
+  "source_trace_sha256": {
+    "L-Uni-Lo_R101.json": "b76c266bdbb2c44fe416bc7ef6a4f76a8c3ee3ae6360d52f0640714686741425",
+    "L-Clu-Lo_C101.json": "1acd66db437288d0ab803393a11ddfc4837a54cb145ec37e863dc6a74b01a4bc",
+    "L-Mix-Lo_RC101.json": "3c3ca861db5ff09b8f0f3d238ea90e09f311ace3aa1afb7371f97923b0000021"
+  },
+  "cases": [
+    {
+      "case_id": "LMI-Clu-Hi_C101",
+      "sha256": "4494e17c59afd473d7e360926dcdd12d7cfa2d676b61c899ee00e318e5fd68fd"
+    },
+    {
+      "case_id": "LMI-Clu-Lo_C101",
+      "sha256": "035f299886b0486bb4e865843fb07d66648f0ca115112f0f9466be4ae4e6db8e"
+    },
+    {
+      "case_id": "LMI-Clu-Me_C101",
+      "sha256": "311c050e602b213f3ee06d26632cd382fdd0e1f0102e7fe2367b2e1f41e49bd8"
+    },
+    {
+      "case_id": "LMI-Mix-Hi_RC101",
+      "sha256": "60444e7444531be07e603f68a24ffa5c4c41494ad81893354d26c427dc9ba9c8"
+    },
+    {
+      "case_id": "LMI-Mix-Lo_RC101",
+      "sha256": "4aeb11d011376a092f8c3ce34c0c10d2bff81549026b3f5180566a4c9985355e"
+    },
+    {
+      "case_id": "LMI-Mix-Me_RC101",
+      "sha256": "a299ee97a75d42b64bae2002f08a3977db9a9ee1e5c158922e41d8c3bec0acb8"
+    },
+    {
+      "case_id": "LMI-Uni-Hi_R101",
+      "sha256": "d52025fa6cf1d06824731ab04d137687e7ca495e9072f3aa576d74d6281db00b"
+    },
+    {
+      "case_id": "LMI-Uni-Lo_R101",
+      "sha256": "962aa37cdf5de1533e5df3559ffc05073a2af52ffde7f6011f1f11bd9e44ecb6"
+    },
+    {
+      "case_id": "LMI-Uni-Me_R101",
+      "sha256": "00316acf4a7a14ea462b2da6004090f30164baf3a8edb7cc7bb3d0891c32cbbf"
+    },
+    {
+      "case_id": "MI-Clu-Hi_C101",
+      "sha256": "a367ec820317de38fd764720595ec2d77c7f7813201e9d786265264b51f827e1"
+    },
+    {
+      "case_id": "MI-Clu-Lo_C101",
+      "sha256": "ed8fb85c5bd1be2230feb42d2f701acdecc170a825f103b8a844e5049af73159"
+    },
+    {
+      "case_id": "MI-Clu-Me_C101",
+      "sha256": "a0c9e39fdc1994bf42873e471e25e167fd31b2632ffd7bb9a8120dfedba7162a"
+    },
+    {
+      "case_id": "MI-Mix-Hi_RC101",
+      "sha256": "5b5fa65431dbcb6c468df0ea5119b25b001f352c8d0dd6e5fa02db80decdec04"
+    },
+    {
+      "case_id": "MI-Mix-Lo_RC101",
+      "sha256": "50cb1308b22d2660dd62d08ee306f8bf29dddb81b0948808a7bb500aa62b05bd"
+    },
+    {
+      "case_id": "MI-Mix-Me_RC101",
+      "sha256": "a34d688c121fa3af0438f505249a8c2c028b3f0dce2201f5e5886ca6894f5bd5"
+    },
+    {
+      "case_id": "MI-Uni-Hi_R101",
+      "sha256": "430fff4cff0db06ccd5ca2d5710d0c5fca222a9d7c5d51cd5aab3abe6c2cf298"
+    },
+    {
+      "case_id": "MI-Uni-Lo_R101",
+      "sha256": "f843a5214da051aca0957d45fec3f3fa4ddbd4dbabf0cebacbb269bd3682e8d1"
+    },
+    {
+      "case_id": "MI-Uni-Me_R101",
+      "sha256": "d58c48a80791d5cb65186716d910f113e0cfec2e26596aba7f19ff8784f915be"
+    },
+    {
+      "case_id": "SMI-Clu-Hi_C101",
+      "sha256": "e525d043b52c8c92c1dc000dbbb941b2889a5e8428ad62bb701cbd9ac02d2c68"
+    },
+    {
+      "case_id": "SMI-Clu-Lo_C101",
+      "sha256": "cc131cee1ad6f105498e5db02f8ebf2588879c87921a9a436ac03b485d0dafac"
+    },
+    {
+      "case_id": "SMI-Clu-Me_C101",
+      "sha256": "f6b9efbd2d6f1d536663ed32aa13d1f7e1fac8b8a9dd081880abf17936fb3c0f"
+    },
+    {
+      "case_id": "SMI-Mix-Hi_RC101",
+      "sha256": "c8c4ab6637d5208a454e56c84aab08e704a3a12d06c6ffda4f0b348736e3cbe3"
+    },
+    {
+      "case_id": "SMI-Mix-Lo_RC101",
+      "sha256": "ca6cce7c144ff9b86ba50b556f06aabf5d59df20f43c6fdb184d1119e5ca8aec"
+    },
+    {
+      "case_id": "SMI-Mix-Me_RC101",
+      "sha256": "af3be70c234be31c9bc6c6dc262d3eb111de08185f1d358c3c25e68b4d5a6384"
+    },
+    {
+      "case_id": "SMI-Uni-Hi_R101",
+      "sha256": "f883f474cebd66d2a8464a6e9a836504ae50e41a2611661ab75186632648746b"
+    },
+    {
+      "case_id": "SMI-Uni-Lo_R101",
+      "sha256": "545f1acebb949bbcbe19548010672d8e76167e7674a213ccc38ee59a5b52b518"
+    },
+    {
+      "case_id": "SMI-Uni-Me_R101",
+      "sha256": "bfac124e364bafabf04ca19f2b3ec3e262d3b30caf5548493a39b961986cb3df"
+    }
+  ]
+}
