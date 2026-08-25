@@ -1,0 +1,5 @@
+decay_group,n_runs,uav_route_exposure_pct,mothership_movement_pct,field_waiting_degradation_pct,aggregation
+all,270,80.1547129393,18.4243723155,1.4209147452,sum_components_divided_by_sum_total
+low,90,78.9851552727,20.182556561,0.8322881664,sum_components_divided_by_sum_total
+medium,90,79.8669977939,18.7152976094,1.4177045967,sum_components_divided_by_sum_total
+high,90,81.1539039383,17.03631872,1.8097773417,sum_components_divided_by_sum_total
